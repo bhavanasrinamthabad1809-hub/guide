@@ -1,0 +1,83 @@
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;              
+  background-color: #fbfdfc;
+  background-image:
+    linear-gradient(#cfeee6 1px, transparent 1px),
+    linear-gradient(90deg, #cfeee6 1px, transparent 1px);
+  background-size: 24px 24px;    
+}
+
+
+.video-row {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.video {
+    border: none;
+    border-radius: 12px;
+}
+
+
+.go-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dayone {
+    width: 150px;
+    height: auto;
+    margin-bottom: -28px;
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+#Letsgo {
+    background: #e94d4d;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+#Letsgo:hover {
+    background: #bd3535;
+    transform: scale(1.05);
+}
+
+
+#back {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+    pointer-events: auto;
+
+    background: #e94d4d;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#back:hover {
+    background: #bd3535;
+    transform: scale(1.05);
+}
+
